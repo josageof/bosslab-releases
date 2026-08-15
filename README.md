@@ -1,4 +1,4 @@
-<table>
+<table border="0">
 <tr>
 <td width="120" align="center">
 <img src="img/logo.png" width="90">
