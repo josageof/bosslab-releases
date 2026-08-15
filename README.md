@@ -38,7 +38,7 @@ The plugin includes a dependency checker to help install missing packages:
 
 ### 3.1 Download the plugin
 
-1. Go to the project repository on GitHub [BOSSLab Releases Page](https://github.com/josageof/bosslab-releases)
+1. Go to the project repository on GitHub [BOSSLab Releases Page](https://github.com/josageof/bosslab/releases/latest)
 2. Download the latest release ZIP from the Releases page.
 
 ### 3.2 Installing from ZIP file
@@ -76,7 +76,7 @@ After starting QGIS with the plugin installed, the **BOSSLab** menu appears in t
 - Help
 
 <div align="center">
-  <img src="img/menu.png" alt="BOSSLab Menu" width="450" 
+  <img src="menu.png" alt="BOSSLab Menu" width="450" 
   style="border: 2px solid #dcdcdc; 
   border-radius: 6px; 
   box-shadow: 0 4px 8px rgba(0,0,0,0.1);
@@ -153,7 +153,7 @@ This version of the plugin is intended purely for educational and research purpo
 To prevent unauthorized commercial exploitation while keeping the tool free for the community, a few minor constraints have been implemented. These limitations will not hinder users who share the developer's original vision: exploring, learning, and testing the processing and interpretation of BOSS data.
 
 - File Import Limit: A maximum of 2 files can be imported at a time.
-- File Size Limit: The maximum size for any imported file is 1 GB
+- File Size Limit: The maximum size for any imported file is 2 GB
 - Export Limit: Users can export a maximum of 2 features per operation.
 
 > [!NOTE]
