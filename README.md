@@ -87,7 +87,7 @@ After starting QGIS with the plugin installed, the **BOSSLab** menu appears in t
 - Help
 
 <div align="center">
-  <img src="menu.png" alt="BOSSLab Menu" width="450" 
+  <img src="img/menu.png" alt="BOSSLab Menu" width="450" 
   style="border: 2px solid #dcdcdc; 
   border-radius: 6px; 
   box-shadow: 0 4px 8px rgba(0,0,0,0.1);
