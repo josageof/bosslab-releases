@@ -1,4 +1,15 @@
+<table>
+<tr>
+<td width="120" align="center">
+<img src="img/logo.png" width="90">
+</td>
+<td>
+
 # BOSSLab — Quick User Guide
+
+</td>
+</tr>
+</table>
 
 BOSSLab is a QGIS plugin designed for importing, processing, and interpreting BOSS acoustic survey data. It allows survey data to be transformed into QGIS layers for visualization, analysis, filtering, and target interpretation in a geospatial workflow.
 
