@@ -49,7 +49,7 @@ The plugin includes a dependency checker to help install missing packages:
 
 ### 3.1 Download the plugin
 
-1. Go to the project repository on GitHub [BOSSLab Releases Page](https://github.com/josageof/bosslab/releases/latest)
+1. Go to the project releases on GitHub ([https://github.com/josageof/bosslab/releases/latest](https://github.com/josageof/bosslab-releases/releases)
 2. Download the latest release ZIP from the Releases page.
 
 ### 3.2 Installing from ZIP file
