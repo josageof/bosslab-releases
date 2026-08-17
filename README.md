@@ -5,7 +5,7 @@
 </td>
 <td>
 
-# BOSSLab — Quick User Guide
+# GeoLab — BOSSLab plugin — Quick User Guide
 
 </td>
 </tr>
